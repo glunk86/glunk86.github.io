@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unholy Roller</title>
+    <link rel="stylesheet" href="../styles/index.css">
+    <script src="../source/audioPlayer.js"></script>
+</head>
+<body>
+    <div id="headerElements">
+        <div id="navbar">
+            <ul>
+                <li><a class="homeColor" id="homeButton" href="../index.html">Ada Morse</a></li>
+                <li class="hideMobile"><a class="aboutColor" href="../index.html#about">About</a></li>
+                <li class="hideMobile"><a class="professionalColor" href="../index.html#professionalProjects">Professional Projects</a></li>
+                <li class="hideMobile"><a class="personalColor" href="../index.html#personalWork">Personal Work</a></li>
+                <li class="hideMobile"><a class="musicColor" href="../index.html#music">Music</a></li>
+                <li class="hideMobile"><a href="../pdfs/DavidMorseResume.pdf" download="Morse_Resume" class="resumeColor">Resume</a></li>
+                <li class="hideMobile"><a class="contactColor" href="#../index.html#contact">Contact</a></li>
+                <li id="audioPlayerControls">
+                    <div id="songNameAndProgressBar">
+                        <p id="songName">fish around and find out</p>
+                        <div id="songProgressBar">
+                            <p id="currentTime"> 0:00</p>
+                            <input id="songProgressSlider" type="range">
+                            <p id="songLength"> 0:00</p>
+                        </div>
+                    </div>
+                    <button id="pausePlayButton" type="button">⏵︎</button>
+                </li>
+            </ul>
+        </div>
+        <!-- <div id="headerDiskWrapper">
+            <img src="images/disk.png">
+        </div> -->
+    </div>
+
+    <div id="projectHeader">
+        <img src="../images/roller.png">
+        <h1 id="projectTitle" class="unholyColor">Unholy Roller</h1>
+    </div>
+
+    <div id="projectDescriptionArea">
+        <div id="projectFlexbox">
+            <div id="projectDescriptionDiv">
+                <p id="projectHook">
+                    Unholy Roller is a bowling-inspired dungeon crawler where you play as the weapon. 
+                    Hammer through a pyramid of sentient pins and strike down the monstrous Kingpin!
+                </p>
+                <p id="projectDescription">
+                    I have been the music composer and audio designer for Unholy Roller since spring 2025. 
+                    Our team of five has participated in the MAGIC Maker Program at RIT, a very competitive 
+                    program where accepted teams work in a studio environment. We have participated in the 
+                    <i>Prototype</i> and <i>Production</i> teirs of the program, and we're working on 
+                    expanding content for a release in spring of 2027.
+                    <br><br>
+                    The game is currenlty a free demo that you can download or play in browser by clicking the link below.
+                </p>
+                <iframe frameborder="0" src="https://itch.io/embed/2560169?bg_color=202843&amp;fg_color=f9da78&amp;link_color=fa5c5c&amp;border_color=da7e3d" width="552" height="167"><a href="https://evilsjustahobby.itch.io/unholy-roller">Unholy Roller by TheCrowsNose, jdoubleu, i can't draw, Neal The Cat</a></iframe>
+            </div>
+
+            <div id="projectInfoCard" class="card unholyColor">
+                <ul>
+                    <li>
+                        <h3>Roles</h3>
+                        <ul class="skills">
+                            <li>Lead Audio Engineer</li>
+                            <li>Music Composition</li>
+                            <li>Sound Effect Creation</li>
+                            <li>Audio Implementation</li>
+                            <li>General Programming Tasks</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <h3>Year</h3>
+                        <ul class="skills">
+                            <li>2025</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <h3>Tools</h3>
+                        <ul class="skills">
+                            <li>Godot</li>
+                            <li>GDScript</li>
+                            <li>Logic Pro</li>
+                            <li>GitHub</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <h3>Skills</h3>
+                        <ul class="skills">
+                            <li>Music Composition</li>
+                            <li>Audio Implementation</li>
+                            <li>Production Environment</li>
+                            <li>Agile Workflow</li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div id="projectAudioSamples">
+            <h2 class="unholyColor">Audio Samples</h2>
+        </div>
+        <div id="songCards" class="cardContainer">
+            <button class="musicButton">
+                <audio controls>
+                    <source src="../audio/rollerHigh.mp3" type="audio/mpeg">
+                    Your browser does not support the audio source.
+                </audio>
+                <img class="unselectedDisk" src="../images/disk.png">
+                <div class="card unholyColor">
+                    <h4>High Intensity Theme</h4>
+                    <h5>from <i>Unholy Roller</i></h5>
+                    <p>
+                        This version of the theme plays when you're near enemies in <i>Unholy Roller</i>. Inspired by "<i>Menu</i>" from <i>Kirby Air Ride</i>.
+                    </p>
+                </div>
+            </button>
+            <button class="musicButton">
+                <audio controls>
+                    <source src="../audio/rollerLow.mp3" type="audio/mpeg">
+                    Your browser does not support the audio source.
+                </audio>
+                <img class="unselectedDisk" src="../images/disk.png">
+                <div class="card unholyColor">
+                    <h4>Low Intensity Theme</h4>
+                    <h5>from <i>Unholy Roller</i></h5>
+                    <p> 
+                        The music switches to this version when the player is far 
+                        away from enemies. 1:06 is a personal highlight!
+                    </p>
+                </div>
+            </button>
+            <button class="musicButton">
+                <audio controls>
+                    <source src="../audio/rollerTitle.mp3" type="audio/mpeg">
+                    Your browser does not support the audio source.
+                </audio>
+                <img class="unselectedDisk" src="../images/disk.png">
+                <div class="card unholyColor">
+                    <h4>Title Theme</h4>
+                    <h5>from <i>Unholy Roller</i></h5>
+                    <p> 
+                        <i>Unholy Roller</i> initially had <i>Doom</i>-inspired music. 
+                        This was me taking that inital idea and giving it some funky flow!
+                    </p>
+                </div>
+            </button>
+            <button class="musicButton">
+                <audio controls>
+                    <source src="../audio/rollerResults.mp3" type="audio/mpeg">
+                    Your browser does not support the audio source.
+                </audio>
+                <img class="unselectedDisk" src="../images/disk.png">
+                <div class="card unholyColor">
+                    <h4>Results</h4>
+                    <h5>from <i>Unholy Roller</i></h5>
+                    <p> 
+                        Super epic victory song to accompany the level complete screen!!!
+                    </p>
+                </div>
+            </button>
+            <button class="musicButton">
+                <audio controls>
+                    <source src="../audio/uhrRollSFX.mp3" type="audio/mpeg">
+                    Your browser does not support the audio source.
+                </audio>
+                <img class="unselectedDisk" src="../images/disk.png">
+                <div class="card unholyColor">
+                    <h4>Gameplay Sound Effects</h4>
+                    <h5>from <i>Unholy Roller</i></h5>
+                    <p> 
+                        Audio recorded from gameplay of fighting standard puncher pins. 
+                        Sound effects featured are launching, rolling, different kind of 
+                        pin hits, getting a strike, and clearing and entering rooms.
+                    </p>
+                </div>
+            </button>
+            <button class="musicButton">
+                <audio controls>
+                    <source src="../audio/uhrClearSFX.mp3" type="audio/mpeg">
+                    Your browser does not support the audio source.
+                </audio>
+                <img class="unselectedDisk" src="../images/disk.png">
+                <div class="card unholyColor">
+                    <h4>Results Sound Effects</h4>
+                    <h5>from <i>Unholy Roller</i></h5>
+                    <p> 
+                        Audio recorded from gameplay of finishing a level. These sounds play when 
+                        tallying up your final scores, and showing the rank you earned.
+                    </p>
+                </div>
+            </button>
+        </div> 
+    </div>
+
+    <!-- <div id="projectCodeSamples">
+        <h2 class="unholyColor">Code Samples</h2>
+        <div class="codeSampleFlexbox">
+            <img src="../images/fishFailure.png">
+            <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+            </p>
+        </div>
+    </div>
+
+    <div id="projectAudioSamples">
+        <h2 class="unholyColor">Audio Samples</h2>
+
+        </div>
+    </div> -->
+
+    <div id="contact">
+        <h2>Contact</h2>
+        <p>
+            The best way to contact me is by <a href="mailto:dmorse04@gmail.com">email</a></li>, and I'll respond as soon as I can. I also have the following social media accounts.
+        </p>
+        <ul id="contactList">
+            <li><a href="https://github.com/glunk86">Github</a></li>
+            <li><a href="https://www.linkedin.com/in/david-morse-aa8a98275/">Linkedin</a></li>
+            <li><a href="https://www.tumblr.com/icantdraw213">Tumblr</a></li>
+            <li><a href="https://www.youtube.com/@icantdraw">YouTube</a></li>
+        </ul>
+    </div>
+</body>
+</html>

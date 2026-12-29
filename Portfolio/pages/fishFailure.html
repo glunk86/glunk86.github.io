@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fish Failure</title>
+    <link rel="stylesheet" href="../styles/index.css">
+    <script src="../source/audioPlayer.js"></script>
+</head>
+<body>
+    <div id="headerElements">
+        <div id="navbar">
+            <ul>
+                <li><a class="homeColor" id="homeButton" href="../index.html">Ada Morse</a></li>
+                <li class="hideMobile"><a class="aboutColor" href="../index.html#about">About</a></li>
+                <li class="hideMobile"><a class="professionalColor" href="../index.html#professionalProjects">Professional Projects</a></li>
+                <li class="hideMobile"><a class="personalColor" href="../index.html#personalWork">Personal Work</a></li>
+                <li class="hideMobile"><a class="musicColor" href="../index.html#music">Music</a></li>
+                <li class="hideMobile"><a href="../pdfs/DavidMorseResume.pdf" download="Morse_Resume" class="resumeColor">Resume</a></li>
+                <li class="hideMobile"><a class="contactColor" href="#../index.html#contact">Contact</a></li>
+                <li id="audioPlayerControls">
+                    <div id="songNameAndProgressBar">
+                        <p id="songName">fish around and find out</p>
+                        <div id="songProgressBar">
+                            <p id="currentTime"> 0:00</p>
+                            <input id="songProgressSlider" type="range">
+                            <p id="songLength"> 0:00</p>
+                        </div>
+                    </div>
+                    <button id="pausePlayButton" type="button">⏵︎</button>
+                </li>
+            </ul>
+        </div>
+        <!-- <div id="headerDiskWrapper">
+            <img src="images/disk.png">
+        </div> -->
+    </div>
+    <div id="projectHeader">
+        <img src="../images/fishFailure.png">
+        <h1 id="projectTitle" class="fishColor">Fish Failure</h1>
+    </div>
+
+    <div id="projectDescriptionArea">
+        <div id="projectFlexbox">
+            <div id="projectDescriptionDiv">
+                <p id="projectHook">
+                    Fish Failure is an asymmetric competitive two-player top-down bullet hell about a fish with legs that doesn't want to win!
+                </p>
+                <p id="projectDescription">
+                    One player controls the fish with legs with the keyboard, purposefully running into enemies and trying to "lose" the game. The other player rotates a shield and gun around the fish with the mouse, trying to protect the fish and stop it from "losing." Players play quick rounds on multiple stages filled with walls, pits, and enemies. The fish player wins by losing all their health and "failing" the game, while the shield and gun player wins by defeating all the enemies.
+                    <br><br>
+                    Fish Failure was develped by four-person team <a href="https://hypothetical-rice.itch.io">Hypothetical Rice</a> (Winter (i can't draw), h1k4r1, Maya Teng, and PurpleHatsOnCats) with the initial theme "<i>you can't make me</i>." It was created and developed in aproximately two months.
+                    <br><br>
+                    My main responsibilities for the project was creating the external level editor and creating and implementing sound. 
+                    <br><br>
+                    Fish Failure is available for download on itch.io.
+                </p>
+                <iframe frameborder="0" src="https://itch.io/embed/2924007?linkback=true&amp;bg_color=d3d8ed&amp;fg_color=222222&amp;link_color=002df2&amp;border_color=829ed5" width="552" height="167"><a href="https://hypothetical-rice.itch.io/fish-failure">Fish Failure by Hypothetical Rice, i can't draw, h1k4r1000, Seth Vandivere, Maya Teng</a></iframe>
+            </div>
+
+            <div id="projectInfoCard" class="card fishColor">
+                <ul>
+                    <li>
+                        <h3>Roles</h3>
+                        <ul class="skills">
+                            <li>Level Editor Implementation</li>
+                            <li>Level Design</li>
+                            <li>Sound Effect Creation</li>
+                            <li>Music Composition</li>
+                            <li>Audio Implementation</li>
+                            <li>Animation</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <h3>Year</h3>
+                        <ul class="skills">
+                            <li>2024</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <h3>Tools</h3>
+                        <ul class="skills">
+                            <li>C#</li>
+                            <li>Monogame</li>
+                            <li>Windows Forms</li>
+                            <li>Visual Studio 2022</li>
+                            <li>Logic Pro</li>
+                            <li>GitHub</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <h3>Skills</h3>
+                        <ul class="skills">
+                            <li>Game Design</li>
+                            <li>File I/O</li>
+                            <li>Music Composition</li>
+                            <li>Audio Design</li>
+                            <li>2D Animation</li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- <div id="projectCodeSamples">
+        <h2 class="fishColor">Code Samples</h2>
+        <div class="codeSampleFlexbox">
+            <img src="../images/fishFailure.png">
+            <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+            </p>
+        </div>
+    </div> -->
+
+    <div id="projectAudioSamples">
+        <h2 class="fishColor">Audio Samples</h2>
+    </div>
+    <div id="songCards" class="cardContainer">
+            <button class="musicButton">
+                <audio controls>
+                    <source src="../audio/fishAround.mp3" type="audio/mpeg">
+                    Your browser does not support the audio source.
+                </audio>
+                <img class="unselectedDisk" src="../images/disk.png">
+                <div class="card fishColor">
+                    <h4>fish around and find out</h4>
+                    <h5>from <i>Fish Failure</i></h5>
+                    <p>
+                        Insipred generally by <i>Splatoon</i> and "<i>Pinball Scuffle</i>" from <i>Kirby Mass Attack.</i>
+                    </p>
+                </div>
+            </button>
+            <button class="musicButton">
+                <audio controls>
+                    <source src="../audio/jerome.mp3" type="audio/mpeg">
+                    Your browser does not support the audio source.
+                </audio>
+                <img class="unselectedDisk" src="../images/disk.png">
+                <div class="card fishColor">
+                    <h4>jerome's new song?!</h4>
+                    <h5>from <i>Fish Failure</i></h5>
+                    <p> 
+                        Experimenting a little with microtonality! It's intentionally supposed to sound goofy.
+                    </p>
+                </div>
+            </button>
+            <button class="musicButton">
+                <audio controls>
+                    <source src="../audio/goFish.mp3" type="audio/mpeg">
+                    Your browser does not support the audio source.
+                </audio>
+                <img class="unselectedDisk" src="../images/disk.png">
+                <div class="card fishColor">
+                    <h4>go fish...</h4>
+                    <h5>from <i>Fish Failure</i></h5>
+                    <p> 
+                        Loosely inspired by <i>Splatoon</i> and "<i>Low Placement Results</i>" from <i>Mario Kart Wii</i>
+                    </p>
+                </div>
+            </button>
+            <button class="musicButton">
+                <audio controls>
+                    <source src="../audio/clavinet.mp3" type="audio/mpeg">
+                    Your browser does not support the audio source.
+                </audio>
+                <img class="unselectedDisk" src="../images/disk.png">
+                <div class="card fishColor">
+                    <h4>i found a clavinet and then made this in an hour</h4>
+                    <h5>from <i>Fish Failure</i></h5>
+                    <p> 
+                        Title says it all really.
+                    </p>
+                </div>
+            </button>
+            <button class="musicButton">
+                <audio controls>
+                    <source src="../audio/sfx.mp3" type="audio/mpeg">
+                    Your browser does not support the audio source.
+                </audio>
+                <img class="unselectedDisk" src="../images/disk.png">
+                <div class="card fishColor">
+                    <h4>Sound Effects</h4>
+                    <h5>from <i>Fish Failure</i></h5>
+                    <p> 
+                        All sound effects created for the game.
+                    </p>
+                </div>
+            </button>
+            <button class="musicButton">
+                <audio controls>
+                    <source src="../audio/213.mp3" type="audio/mpeg">
+                    Your browser does not support the audio source.
+                </audio>
+                <img class="unselectedDisk" src="../images/disk.png">
+                <div class="card fishColor">
+                    <h4>Track #213</h4>
+                    <h5>from <i>Fish Failure</i></h5>
+                    <p> 
+                        . . .
+                    </p>
+                </div>
+            </button>
+        </div>
+    </div>
+
+    <div id="contact">
+        <h2>Contact</h2>
+        <p>
+            The best way to contact me is by <a href="mailto:dmorse04@gmail.com">email</a></li>, and I'll respond as soon as I can. I also have the following social media accounts.
+        </p>
+        <ul id="contactList">
+            <li><a href="https://github.com/glunk86">Github</a></li>
+            <li><a href="https://www.linkedin.com/in/david-morse-aa8a98275/">Linkedin</a></li>
+            <li><a href="https://www.tumblr.com/icantdraw213">Tumblr</a></li>
+            <li><a href="https://www.youtube.com/@icantdraw">YouTube</a></li>
+        </ul>
+    </div>
+</body>
+</html>
